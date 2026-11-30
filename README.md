@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/yazyk-skvoz-epohi"><img src="banner.png" width="100%" alt="yazyk-skvoz-epohi — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/yazyk-skvoz-epohi@main/repo-muse.svg" width="100%" alt="Муза yazyk-skvoz-epohi: мастерская КОЛОННА ПИСЬМЕН, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 54 | 7 | 82 | 2026-11-28 | 1 |
+| 59 | 10 | 96 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# yazyk-skvoz-epohi
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/yazyk-skvoz-epohi"><img src="banner.png" width="100%" alt="yazyk-skvoz-epohi — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # yazyk-skvoz-epohi
 
