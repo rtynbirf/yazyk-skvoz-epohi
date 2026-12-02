@@ -15,7 +15,7 @@ permissions:
 
 on:
   schedule:
-    - cron: '37 3 * * *' # ежедневно 03:37 UTC — вне топа часа
+    - cron: '43 5 * * *' # ежедневно 03:37 UTC — вне топа часа
   workflow_dispatch: # по требованию Хозяина
 
 concurrency:
